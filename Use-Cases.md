@@ -1,0 +1,51 @@
+# Use cases
+
+## Run the same commands on several servers
+
+The classic case: patching, checking or configuring a group of hosts.
+
+1. Open one tab per server and `ssh` into each (or use your own SSH launcher).
+2. Go to the first tab and press `Cmd+Shift+J` → **← BRING all N tab(s) on the right**.
+   All servers are now panes of one tab, arranged automatically.
+3. Press `Cmd+Shift+E`. The border turns red, and the badge says `⟳ SYNC`.
+4. Type once: `sudo apt update && sudo apt upgrade -y`. Every server runs it.
+5. One server needs a different answer? Click its pane, press `Cmd+Shift+X` to exclude it,
+   answer there, then press `Cmd+Shift+X` again to include it.
+6. Done? `Cmd+Shift+E` turns sync off.
+
+![Four servers in one synced tab](images/use-servers-dark.png)
+
+## Compare output side by side
+
+Run `cat /etc/nginx/nginx.conf`, `df -h` or `systemctl status app` in all panes and scroll
+with the mouse wheel: all synced panes scroll together, so the same part stays side by side.
+
+## Watch logs, then act on one
+
+1. Sync a tab and run `tail -f /var/log/app.log` everywhere.
+2. Spot a problem on one host. Zoom that pane (`Cmd+Shift+Enter`, or **Pane: zoom / unzoom**
+   in the palette) to read it full size. The [zoom indicator](Zoom-Indicator) reminds you the
+   others are hidden, and keys go only to the zoomed pane.
+3. Unzoom and you're back to all of them.
+
+## Two groups at the same time
+
+Sync two tabs, for example web servers and database servers. Each gets its own color (red and
+blue), so the border, split lines, tab marks and badge always tell you which group you are
+typing into.
+
+![Two synced tabs in different colors](images/two-sessions-dark.png)
+
+## Reorganize a busy tab
+
+- Too many panes to read? **Disband** gives every pane its own tab. Later, gather them back.
+- Wrong arrangement? `Cmd+Shift+J` → type `lay` → pick **Grid** or **Main on the left**.
+- A pane belongs in another window? `Cmd+Shift+J` → **→ SEND to window …**.
+- Need a pane from another tab next to this one? **← BRING** it, and pick the side.
+
+## Typing on a non-US keyboard
+
+With a Turkish (or other) keyboard, plain broadcast tools often lose characters like `ç ğ ı ö
+ş ü`, `İ`, or AltGr/Option characters such as `@ € { [ ] } ~`. panes-in-sync binds the
+characters of your actual [keyboard layout](Keyboard-Layouts), so `echo "çğıöşü İ @€{}"`
+arrives identically in every pane.

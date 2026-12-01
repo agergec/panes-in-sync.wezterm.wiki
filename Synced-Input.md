@@ -1,0 +1,83 @@
+# Synced input
+
+Press `Cmd+Shift+E` (`Ctrl+Shift+E` on Windows/Linux) and everything you type goes to every
+pane of the current tab. Press it again to stop.
+
+![Three synced panes running the same command](images/sync-on-dark.png)
+
+## What gets mirrored
+
+- Letters, digits and punctuation, including national letters (ç ğ ı ö ş ü …) and the
+  Shift and Option/AltGr characters of your [keyboard layout](Keyboard-Layouts).
+- Ctrl keys: `Ctrl+C` stops the command in every pane, `Ctrl+D`, `Ctrl+R` …
+- Enter, Tab, Backspace, Escape, arrows, Home/End, Page Up/Down, F-keys.
+- Paste, and your own `SendString` shortcuts from `config.keys`.
+
+Each pane receives a **real keystroke**, not pasted text, and encodes it for its own mode.
+That is why vim, less, readline and bracketed paste behave correctly in every pane.
+
+## How you can tell sync is on
+
+Each sync session gets its own color: red, blue, green, yellow, purple, cyan. Colors are
+unique across all windows, so two synced tabs never share one. The color shows in four
+places:
+
+| Where | What |
+|---|---|
+| Window border | Drawn in the session color while the synced tab is active |
+| Split lines | The lines between panes take the session color |
+| Tab bar | A `⟳` mark in the session color in front of the tab title |
+| Status bar | A `⟳ SYNC` badge in the session color |
+
+![Two synced tabs with different colors in the tab bar](images/two-sessions-dark.png)
+
+Sync is **per tab**. You can sync several tabs at once; switching tabs switches the border,
+split color and key table to that tab.
+
+## Exclude a pane
+
+While syncing, press `Cmd+Shift+X` (`Ctrl+Shift+O` on Windows/Linux) in a pane to leave it
+out. It stops receiving typed keys and gets a tinted background (mixed from your theme's
+red, so it follows light/dark). Press the key again to include it.
+
+![One excluded pane with a tinted background; the badge shows SYNC 2/3](images/sync-exclude-dark.png)
+
+The badge tells you what happens to your next keystroke:
+
+| Badge | Meaning |
+|---|---|
+| `⟳ SYNC` | All panes receive keys |
+| `⟳ SYNC 2/3` | 2 of the 3 panes receive keys (one is excluded) |
+| `⟳ SYNC · excluded` | You are in an excluded pane: keys go only here |
+
+Typing in an excluded pane goes only to that pane. This is handy for checking something on
+one host without leaving the synced tab.
+
+## Scrolling
+
+- The **mouse wheel** scrolls all synced panes together, so you can compare output side by
+  side.
+- **Typing** jumps every pane back to the bottom first.
+
+## Command palette while syncing
+
+WezTerm's command palette can't be typed into while sync is on. So the palette key opens a
+**sync-safe command list** instead: the plugin's commands, your own palette entries and the
+common WezTerm commands (split, zoom, new tab, search, copy mode, font size …). Type to
+filter, Enter to run, Esc to close.
+
+![The sync-safe command list](images/sync-palette-dark.png)
+
+## When keys go to one pane only
+
+Sync steps aside, and keys go only to the focused pane, when:
+
+- an overlay has the focus (search, copy mode, a selector, the launcher);
+- a pane of the tab is [zoomed](Zoom-Indicator), because the other panes are hidden;
+- the focused pane is excluded.
+
+## Limits
+
+WezTerm has no "any key" hook, so sync works with a key table that lists every key worth
+mirroring. A key that isn't in the table reaches only the focused pane. For layouts other
+than the presets, see [Keyboard layouts](Keyboard-Layouts).
