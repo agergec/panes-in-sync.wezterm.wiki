@@ -3,7 +3,7 @@
 Rearrange the panes of the current tab. Open the list with `Cmd+Shift+J` (the ⊞ LAYOUT rows)
 or from the command palette (**Pane: change layout of this tab…**).
 
-![The layout list](images/layout-picker-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/layout-picker-dark.png"><img src="images/layout-picker-light.png" alt="The layout list"></picture>
 
 The focused pane always comes first (top left), and panes get even sizes.
 
@@ -19,12 +19,12 @@ The focused pane always comes first (top left), and panes get even sizes.
 
 <table>
 <tr>
-<td><img src="images/layout-two-columns-dark.png" alt="Two columns with 5 panes"><br>Two columns, 5 panes</td>
-<td><img src="images/layout-grid-dark.png" alt="Grid with 6 panes"><br>Grid, 6 panes</td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="images/layout-two-columns-dark.png"><img src="images/layout-two-columns-light.png" alt="Two columns with 5 panes"></picture><br>Two columns, 5 panes</td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="images/layout-grid-dark.png"><img src="images/layout-grid-light.png" alt="Grid with 6 panes"></picture><br>Grid, 6 panes</td>
 </tr>
 <tr>
-<td><img src="images/layout-main-left-dark.png" alt="Main on the left with 4 panes"><br>Main on the left, 4 panes</td>
-<td><img src="images/layout-main-top-dark.png" alt="Main on top with 4 panes"><br>Main on top, 4 panes</td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="images/layout-main-left-dark.png"><img src="images/layout-main-left-light.png" alt="Main on the left with 4 panes"></picture><br>Main on the left, 4 panes</td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="images/layout-main-top-dark.png"><img src="images/layout-main-top-light.png" alt="Main on top with 4 panes"></picture><br>Main on top, 4 panes</td>
 </tr>
 </table>
 

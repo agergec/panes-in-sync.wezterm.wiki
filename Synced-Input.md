@@ -3,7 +3,7 @@
 Press `Cmd+Shift+E` (`Ctrl+Shift+E` on Windows/Linux) and everything you type goes to every
 pane of the current tab. Press it again to stop.
 
-![Three synced panes running the same command](images/sync-on-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-on-dark.png"><img src="images/sync-on-light.png" alt="Three synced panes running the same command"></picture>
 
 ## What gets mirrored
 
@@ -29,7 +29,7 @@ places:
 | Tab bar | A `⟳` mark in the session color in front of the tab title |
 | Status bar | A `⟳ SYNC` badge in the session color |
 
-![Two synced tabs with different colors in the tab bar](images/two-sessions-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/two-sessions-dark.png"><img src="images/two-sessions-light.png" alt="Two synced tabs with different colors in the tab bar"></picture>
 
 Sync is **per tab**. You can sync several tabs at once; switching tabs switches the border,
 split color and key table to that tab.
@@ -40,7 +40,7 @@ While syncing, press `Cmd+Shift+X` (`Ctrl+Shift+O` on Windows/Linux) in a pane t
 out. It stops receiving typed keys and gets a tinted background (mixed from your theme's
 red, so it follows light/dark). Press the key again to include it.
 
-![One excluded pane with a tinted background; the badge shows SYNC 2/3](images/sync-exclude-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-exclude-dark.png"><img src="images/sync-exclude-light.png" alt="One excluded pane with a tinted background; the badge shows SYNC 2/3"></picture>
 
 The badge tells you what happens to your next keystroke:
 
@@ -66,7 +66,7 @@ WezTerm's command palette can't be typed into while sync is on. So the palette k
 common WezTerm commands (split, zoom, new tab, search, copy mode, font size …). Type to
 filter, Enter to run, Esc to close.
 
-![The sync-safe command list](images/sync-palette-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-palette-dark.png"><img src="images/sync-palette-light.png" alt="The sync-safe command list"></picture>
 
 ## When keys go to one pane only
 

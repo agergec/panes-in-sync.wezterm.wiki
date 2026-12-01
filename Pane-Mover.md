@@ -4,7 +4,7 @@ Press `Cmd+Shift+J` (`Ctrl+Shift+J` on Windows/Linux) for one list that moves pa
 directions. Type to filter (`send`, `bring`, `layout`, a tab title or a folder name), Enter to
 run, Esc to close.
 
-![The pane mover list](images/pane-mover-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/pane-mover-dark.png"><img src="images/pane-mover-light.png" alt="The pane mover list"></picture>
 
 ## → SEND: move this pane away
 

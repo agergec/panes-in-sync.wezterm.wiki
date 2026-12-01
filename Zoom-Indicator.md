@@ -4,7 +4,7 @@ WezTerm can zoom a pane (`TogglePaneZoomState`) so it fills the tab and hides th
 panes. WezTerm itself shows nothing for it, so it's easy to forget there are hidden panes.
 panes-in-sync shows it in two places:
 
-![A zoomed tab: the zoom mark on the tab and the ZOOM 1/3 badge](images/zoom-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/zoom-dark.png"><img src="images/zoom-light.png" alt="A zoomed tab: the zoom mark on the tab and the ZOOM 1/3 badge"></picture>
 
 | Where | What |
 |---|---|

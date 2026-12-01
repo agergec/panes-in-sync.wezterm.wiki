@@ -6,7 +6,7 @@
 management tools: send and bring panes between tabs and windows, gather tabs, automatic
 layouts, disband, and a zoom indicator.
 
-![Three synced panes: red window border and split lines, ⟳ mark on the tab, SYNC badge in the status bar](images/sync-on-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-on-dark.png"><img src="images/sync-on-light.png" alt="Three synced panes: red window border and split lines, ⟳ mark on the tab, SYNC badge in the status bar"></picture>
 
 ## Features at a glance
 

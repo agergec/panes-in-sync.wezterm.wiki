@@ -13,7 +13,7 @@ The classic case: patching, checking or configuring a group of hosts.
    answer there, then press `Cmd+Shift+X` again to include it.
 6. Done? `Cmd+Shift+E` turns sync off.
 
-![Four servers in one synced tab](images/use-servers-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/use-servers-dark.png"><img src="images/use-servers-light.png" alt="Four servers in one synced tab"></picture>
 
 ## Compare output side by side
 
@@ -34,7 +34,7 @@ Sync two tabs, for example web servers and database servers. Each gets its own c
 blue), so the border, split lines, tab marks and badge always tell you which group you are
 typing into.
 
-![Two synced tabs in different colors](images/two-sessions-dark.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/two-sessions-dark.png"><img src="images/two-sessions-light.png" alt="Two synced tabs in different colors"></picture>
 
 ## Reorganize a busy tab
 
