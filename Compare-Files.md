@@ -42,8 +42,14 @@ The diff uses [delta](https://github.com/dandavison/delta) when it is installed
 
 ## Things to know
 
-- **Both panes need a shell prompt.** The command is typed like you would type it. In
-  vim, less, an sftp session or a running program it can't work.
+- **Both panes need a shell prompt** of a POSIX shell (sh, bash, zsh, dash, busybox; not
+  fish or csh). A pane running vim, less or another full-screen program is refused with a
+  notice. An sftp session or a running command can't answer either.
+- **Paths:** `~/` at the start is expanded on the server. Nothing else is expanded: no
+  `$VARS`, no wildcards.
+- **Complete or nothing:** the server also sends the file size. If the block arrives
+  incomplete (a mux client pane fetches lines late), it is read again until it is
+  complete, so a partial read never shows up as a difference.
 - **Works while sync is on.** The command goes only to the two chosen panes.
 - **Size limit:** the file passes through the scrollback. With
   `scrollback_lines = 100000` that is about 5 MB.
