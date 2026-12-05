@@ -9,6 +9,7 @@
 - [Pane mover](Pane-Mover)
 - [Layouts](Layouts)
 - [Zoom indicator](Zoom-Indicator)
+- [Compare files](Compare-Files)
 - [Notices and dimming](Notices-and-Dimming)
 
 **Reference**

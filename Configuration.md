@@ -19,6 +19,7 @@ pis.apply_to_config(config, {
 | `sync_toggle_key` | `Cmd+Shift+E` / `Ctrl+Shift+E` | Sync on/off for this tab |
 | `sync_exclude_key` | `Cmd+Shift+X` / `Ctrl+Shift+O` | Exclude / include this pane |
 | `pane_move_key` | `Cmd+Shift+J` / `Ctrl+Shift+J` | Pane mover |
+| `compare_key` | `Cmd+Shift+K` / `Ctrl+Shift+Y` | [Compare files](Compare-Files); `false`: no key |
 | `command_palette_key` | `Cmd+Shift+P` / `Ctrl+Shift+P` | An existing binding is redirected, or one is added |
 | `sync_mouse_wheel` | `true` | The wheel scrolls all synced panes |
 | `command_palette` | `true` | Register `augment-command-palette` |
@@ -45,6 +46,7 @@ Windows/Linux. Exclude uses O there because `Ctrl+Shift+X` is WezTerm's copy mod
 | `pis.actions.gather_right` | Action: gather the tabs on the right |
 | `pis.actions.layout_picker` | Action: the layout list |
 | `pis.actions.zoom_toggle` | Action: zoom / unzoom and redraw the status |
+| `pis.actions.compare_file` | Action: compare a file with another pane |
 | `pis.apply_layout(window, pane, kind, gather_right)` | Apply a layout by name: `two_columns`, `side_by_side`, `stacked`, `grid`, `main_left`, `main_top`, `disband` |
 | `pis.palette_entries(extra)` | The palette entries, with yours added |
 | `pis.palette_only_entries()` | Only the plugin's entries |

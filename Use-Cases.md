@@ -20,6 +20,13 @@ The classic case: patching, checking or configuring a group of hosts.
 Run `cat /etc/nginx/nginx.conf`, `df -h` or `systemctl status app` in all panes and scroll
 with the mouse wheel: all synced panes scroll together, so the same part stays side by side.
 
+## Check that two servers have the same config
+
+Two servers behind a PAM gateway should have the same `app.conf`. Put them side by side
+in one tab, press `Cmd+Shift+K`, type `/etc/app/app.conf`. Identical files get a notice;
+otherwise a side-by-side diff opens in a new tab, tabs vs spaces and CRLF included. See
+[Compare files](Compare-Files).
+
 ## Watch logs, then act on one
 
 1. Sync a tab and run `tail -f /var/log/app.log` everywhere.

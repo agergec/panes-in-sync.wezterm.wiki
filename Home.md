@@ -4,7 +4,7 @@
 [WezTerm](https://wezterm.org) plugin that adds synchronized input (like tmux
 `synchronize-panes`, MobaXterm MultiExec or iTerm2 Broadcast Input) and a set of pane
 management tools: send and bring panes between tabs and windows, gather tabs, automatic
-layouts, disband, and a zoom indicator.
+layouts, disband, a zoom indicator, and a file compare between two panes.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-on-dark.png"><img src="images/sync-on-light.png" alt="Three synced panes: red window border and split lines, ⟳ mark on the tab, SYNC badge in the status bar"></picture>
 
@@ -19,6 +19,7 @@ layouts, disband, and a zoom indicator.
 | Layouts | Two columns, side by side, stacked, grid, main left, main top | [Layouts](Layouts) |
 | Disband | Every other pane goes to its own tab | [Layouts](Layouts#disband) |
 | Zoom indicator | Shows when a zoomed pane is hiding the others | [Zoom indicator](Zoom-Indicator) |
+| Compare files | Diff a file between two servers that can't reach each other | [Compare files](Compare-Files) |
 | Notices and dimming | Short status-bar messages, dimmed inactive panes | [Notices and dimming](Notices-and-Dimming) |
 
 ## Start here
