@@ -40,6 +40,11 @@ While syncing, press `Cmd+Shift+X` (`Ctrl+Shift+O` on Windows/Linux) in a pane t
 out. It stops receiving typed keys and gets a tinted background (mixed from your theme's
 red, so it follows light/dark). Press the key again to include it.
 
+With the mouse: `Cmd+Shift+click` (`Ctrl+Shift+click` on Windows/Linux) on any pane of the
+synced tab excludes or includes that pane, without moving to it first. Shift makes the click
+reach WezTerm even over programs that use the mouse (vim, htop). Without sync the click does
+nothing.
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-exclude-dark.png"><img src="images/sync-exclude-light.png" alt="One excluded pane with a tinted background; the badge shows SYNC 2/3"></picture>
 
 The badge tells you what happens to your next keystroke:
@@ -49,6 +54,7 @@ The badge tells you what happens to your next keystroke:
 | `⟳ SYNC` | All panes receive keys |
 | `⟳ SYNC 2/3` | 2 of the 3 panes receive keys (one is excluded) |
 | `⟳ SYNC · excluded` | You are in an excluded pane: keys go only here |
+| `⟳ SYNC PAUSED · swap` | The pane picker for a swap is open; keys go to the focused pane only |
 
 Typing in an excluded pane goes only to that pane. This is handy for checking something on
 one host without leaving the synced tab.
@@ -65,6 +71,15 @@ WezTerm's command palette can't be typed into while sync is on. So the palette k
 **sync-safe command list** instead: the plugin's commands, your own palette entries and the
 common WezTerm commands (split, zoom, new tab, search, copy mode, font size …). Type to
 filter, Enter to run, Esc to close.
+
+The list has **swap with another pane** too. WezTerm's pane picker can't be typed into while
+sync is on either, so:
+
+- in a tab with 2 panes the two swap at once, and sync stays on;
+- with 3 or more panes, sync pauses and the badge shows `⟳ SYNC PAUSED · swap` while the pane
+  picker is open. Sync resumes as soon as the panes have swapped. If you close the picker
+  with Esc, it resumes at the latest 10 seconds after the picker opened: until then, keys go
+  to the focused pane only.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-palette-dark.png"><img src="images/sync-palette-light.png" alt="The sync-safe command list"></picture>
 

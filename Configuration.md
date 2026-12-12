@@ -22,6 +22,7 @@ pis.apply_to_config(config, {
 | `compare_key` | `Cmd+Shift+K` / `Ctrl+Shift+Y` | [Compare files](Compare-Files); `false`: no key |
 | `command_palette_key` | `Cmd+Shift+P` / `Ctrl+Shift+P` | An existing binding is redirected, or one is added |
 | `sync_mouse_wheel` | `true` | The wheel scrolls all synced panes |
+| `sync_exclude_click` | `{ mods = 'CMD\|SHIFT' }` / `CTRL\|SHIFT` | While syncing, a click with these mods excludes / includes the clicked pane; `false`: off |
 | `command_palette` | `true` | Register `augment-command-palette` |
 | `extra_palette_entries` | `{}` | Your own palette entries, listed between the Sync and Pane groups |
 | `pane_count_mark` | `true` | boxed pane count on tabs with 2+ panes; `false`: zoom mark only |
@@ -48,6 +49,8 @@ Windows/Linux. Exclude uses O there because `Ctrl+Shift+X` is WezTerm's copy mod
 | `pis.actions.layout_picker` | Action: the layout list |
 | `pis.actions.zoom_toggle` | Action: zoom / unzoom and redraw the status |
 | `pis.actions.compare_file` | Action: compare a file with another pane |
+| `pis.actions.swap_with_active` | Action: swap with a picked pane (sync-safe) |
+| `pis.actions.swap_keep_focus` | Action: swap with a picked pane, focus stays here (sync-safe) |
 | `pis.apply_layout(window, pane, kind, gather_right)` | Apply a layout by name: `two_columns`, `side_by_side`, `stacked`, `grid`, `main_left`, `main_top`, `disband` |
 | `pis.palette_entries(extra)` | The palette entries, with yours added |
 | `pis.palette_only_entries()` | Only the plugin's entries |
