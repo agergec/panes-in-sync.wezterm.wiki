@@ -24,6 +24,7 @@ pis.apply_to_config(config, {
 | `sync_mouse_wheel` | `true` | The wheel scrolls all synced panes |
 | `command_palette` | `true` | Register `augment-command-palette` |
 | `extra_palette_entries` | `{}` | Your own palette entries, listed between the Sync and Pane groups |
+| `pane_count_mark` | `true` | boxed pane count on tabs with 2+ panes; `false`: zoom mark only |
 | `inactive_pane_hsb` | `{ saturation = 0.7, brightness = 0.65 }` | `false` keeps yours |
 | `refresh_status` | `nil` | `function(window, pane)` for immediate status redraws |
 
