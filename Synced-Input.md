@@ -24,15 +24,15 @@ places:
 
 | Where | What |
 |---|---|
-| Window border | Drawn in the session color while the synced tab is active. It takes its space from `window_padding`, so the panes keep their size (with a padding thinner than 0.4 cell at the sides or 0.2 cell at the top and bottom they shrink a little) |
+| Window border | Only with `sync_border = true`: drawn in the session color while the synced tab is active. It takes its space from `window_padding`, so the panes keep their size (with a padding thinner than 0.4 cell at the sides or 0.2 cell at the top and bottom they shrink a little) |
 | Split lines | The lines between panes take the session color |
-| Tab bar | A `⟳` mark in the session color in front of the tab title |
+| Tab bar | The tab title in the session color; with `sync_tab_icon = true` also a `⟳` mark in front of it |
 | Status bar | A `⟳ SYNC` badge in the session color |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/two-sessions-dark.png"><img src="images/two-sessions-light.png" alt="Two synced tabs with different colors in the tab bar"></picture>
 
-Sync is **per tab**. You can sync several tabs at once; switching tabs switches the border,
-split color and key table to that tab.
+Sync is **per tab**. You can sync several tabs at once; switching tabs switches the colors
+and the key table to that tab.
 
 ## Exclude a pane
 

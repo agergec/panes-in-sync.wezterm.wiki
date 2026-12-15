@@ -29,7 +29,7 @@ you helper functions to call from the handlers you already have.
 
 ```lua
 wezterm.on('format-tab-title', function(tab, tabs, panes, cfg, hover, max_width)
-  local mark, width = pis.tab_mark(tab.tab_id) -- zoom / '⟳ ' cells and their width, or nil
+  local mark, width = pis.tab_mark(tab.tab_id) -- pane count / zoom / sync color cells and their width, or nil
   if not mark then
     return nil
   end
@@ -47,8 +47,8 @@ end)
 
 | Hook | Why it's needed |
 |---|---|
-| `pis.tab_mark` | Shows `⟳` on synced tabs and the zoom mark on zoomed tabs |
-| `pis.reconcile` | Follows tab switches: window border, split color and key table belong to the active tab |
+| `pis.tab_mark` | Colors the title of synced tabs; shows the pane count and the zoom mark |
+| `pis.reconcile` | Follows tab switches: split color (and window border) and key table belong to the active tab |
 | `pis.status_cells` | The notice, ZOOM and SYNC badges |
 
 ## 3. Optional

@@ -31,7 +31,7 @@ panes-in-sync shows it in two places:
 | Status bar | ` 󰊓 ZOOM 1/3 `: 1 of 3 panes is visible |
 
 Both appear only for tabs with 2 or more panes, and disappear when you unzoom. On a synced
-tab the zoom mark sits next to the `⟳` mark, and the ZOOM badge comes before the SYNC badge.
+tab the zoom mark has the session color, and the ZOOM badge comes before the SYNC badge.
 
 While a pane is zoomed, sync sends keys only to that pane, because the others are hidden.
 

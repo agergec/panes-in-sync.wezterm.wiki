@@ -7,7 +7,7 @@ The classic case: patching, checking or configuring a group of hosts.
 1. Open one tab per server and `ssh` into each (or use your own SSH launcher).
 2. Go to the first tab and press `Cmd+Shift+J` → **← BRING all N tab(s) on the right**.
    All servers are now panes of one tab, arranged automatically.
-3. Press `Cmd+Shift+E`. The border turns red, and the badge says `⟳ SYNC`.
+3. Press `Cmd+Shift+E`. The tab title and the split lines turn red, and the badge says `⟳ SYNC`.
 4. Type once: `sudo apt update && sudo apt upgrade -y`. Every server runs it.
 5. One server needs a different answer? Click its pane, press `Cmd+Shift+X` to exclude it,
    answer there, then press `Cmd+Shift+X` again to include it.
@@ -38,7 +38,7 @@ otherwise a side-by-side diff opens in a new tab, tabs vs spaces and CRLF includ
 ## Two groups at the same time
 
 Sync two tabs, for example web servers and database servers. Each gets its own color (red and
-blue), so the border, split lines, tab marks and badge always tell you which group you are
+blue), so the tab titles, split lines and badge always tell you which group you are
 typing into.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/two-sessions-dark.png"><img src="images/two-sessions-light.png" alt="Two synced tabs in different colors"></picture>

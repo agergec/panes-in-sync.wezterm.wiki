@@ -8,6 +8,8 @@ layouts, disband, a zoom indicator, and a file compare between two panes.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-on-dark.png"><img src="images/sync-on-light.png" alt="Three synced panes: red window border and split lines, ⟳ mark on the tab, SYNC badge in the status bar"></picture>
 
+*Shown with `sync_border = true` and `sync_tab_icon = true`; both are off by default.*
+
 ## Features at a glance
 
 | Feature | What it does | Page |
