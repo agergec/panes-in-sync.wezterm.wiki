@@ -24,7 +24,7 @@ places:
 
 | Where | What |
 |---|---|
-| Window border | Drawn in the session color while the synced tab is active |
+| Window border | Drawn in the session color while the synced tab is active. It takes its space from `window_padding`, so the panes keep their size (with a padding thinner than 0.4 cell at the sides or 0.2 cell at the top and bottom they shrink a little) |
 | Split lines | The lines between panes take the session color |
 | Tab bar | A `⟳` mark in the session color in front of the tab title |
 | Status bar | A `⟳ SYNC` badge in the session color |
