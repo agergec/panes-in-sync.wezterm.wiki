@@ -1,20 +1,22 @@
-# Pane count and zoom indicator
+# Split tabs and zoom indicator
 
-## Pane count on the tab
+## Mark on split tabs
 
 A tab with several panes looks like any other tab in the tab bar, so it's easy to miss.
-panes-in-sync puts the number of panes in front of the title as a boxed number: 󰎪 for
-3 panes, 󰎿 for 10 or more. Tabs with a single pane get no mark. The box keeps the count
-apart from the tab index next to it.
+panes-in-sync puts a grid icon in front of its title. While one of its panes is zoomed, the
+grid turns into a focus icon. Tabs with a single pane get no mark.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/tab-marks-dark.png"><img src="images/tab-marks-light.png" alt="Tab bar: a 3-pane tab, a zoomed 2-pane tab and a tab with 12 panes"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tab-marks-dark.png"><img src="images/tab-marks-light.png" alt="Tab bar: a plain tab, a split tab with a grid, a zoomed tab with a focus icon, and the same two on synced tabs in their session colors"></picture>
 
-From left: one pane (no mark), 3 panes, a zoomed tab with 2 panes, 12 panes.
+From left: one pane (no mark), several panes, a zoomed tab, then a split and a zoomed tab
+that are synced.
 
-To turn the count off and keep only the zoom mark:
+To see the number of panes instead (a boxed digit, 9+ for 10 or more), or no mark at all
+except the focus icon:
 
 ```lua
-pis.apply_to_config(config, { pane_count_mark = false })
+pis.apply_to_config(config, { pane_count_mark = 'count' }) -- boxed number
+pis.apply_to_config(config, { pane_count_mark = false })   -- focus icon only
 ```
 
 ## Zoom indicator
@@ -23,15 +25,15 @@ WezTerm can zoom a pane (`TogglePaneZoomState`) so it fills the tab and hides th
 panes. WezTerm itself shows nothing for it, so it's easy to forget there are hidden panes.
 panes-in-sync shows it in two places:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/zoom-dark.png"><img src="images/zoom-light.png" alt="A zoomed tab: the zoom mark on the tab and the ZOOM 1/3 badge"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/zoom-dark.png"><img src="images/zoom-light.png" alt="A zoomed tab: the focus icon on the tab and the ZOOM 1/3 badge at the right"></picture>
 
 | Where | What |
 |---|---|
-| Tab bar | A 󰊓 mark in front of the tab title (before the pane count), visible from every tab |
-| Status bar | ` 󰊓 ZOOM 1/3 `: 1 of 3 panes is visible |
+| Tab bar | A focus icon in front of the tab title (with `'count'`: before the number), visible from every tab |
+| Status bar | The same icon and `ZOOM 1/3`: 1 of 3 panes is visible |
 
 Both appear only for tabs with 2 or more panes, and disappear when you unzoom. On a synced
-tab the zoom mark has the session color, and the ZOOM badge comes before the SYNC badge.
+tab the focus icon has the session color, and the ZOOM badge comes before the SYNC badge.
 
 While a pane is zoomed, sync sends keys only to that pane, because the others are hidden.
 

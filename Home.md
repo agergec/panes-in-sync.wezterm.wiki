@@ -20,7 +20,7 @@ layouts, disband, a zoom indicator, and a file compare between two panes.
 | Gather tabs | Pull the tabs on the right into this tab, arranged automatically | [Pane mover](Pane-Mover#gather-the-tabs-on-the-right) |
 | Layouts | Two columns, side by side, stacked, grid, main left, main top | [Layouts](Layouts) |
 | Disband | Every other pane goes to its own tab | [Layouts](Layouts#disband) |
-| Pane count and zoom | Shows how many panes a tab has, and when a zoomed pane is hiding the others | [Zoom indicator](Zoom-Indicator) |
+| Split tabs and zoom | Marks tabs with several panes, and when a zoomed pane is hiding the others | [Zoom indicator](Zoom-Indicator) |
 | Compare files | Diff a file between two servers that can't reach each other | [Compare files](Compare-Files) |
 | Notices and dimming | Short status-bar messages, dimmed inactive panes | [Notices and dimming](Notices-and-Dimming) |
 

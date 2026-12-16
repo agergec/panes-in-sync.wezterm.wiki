@@ -8,7 +8,7 @@
 - [Synced input](Synced-Input)
 - [Pane mover](Pane-Mover)
 - [Layouts](Layouts)
-- [Pane count and zoom](Zoom-Indicator)
+- [Split tabs and zoom](Zoom-Indicator)
 - [Compare files](Compare-Files)
 - [Notices and dimming](Notices-and-Dimming)
 
