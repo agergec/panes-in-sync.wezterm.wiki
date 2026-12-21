@@ -23,6 +23,7 @@ pis.apply_to_config(config, {
 | `command_palette_key` | `Cmd+Shift+P` / `Ctrl+Shift+P` | An existing binding is redirected, or one is added |
 | `sync_mouse_wheel` | `true` | The wheel scrolls all synced panes |
 | `sync_exclude_click` | `{ mods = 'CMD\|SHIFT' }` / `CTRL\|SHIFT` | While syncing, a click with these mods excludes / includes the clicked pane; `false`: off |
+| `sync_select_start` | `true` | With sync off, the exclude key / click starts sync on that pane only, and more clicks add panes; `false`: they do nothing without sync |
 | `command_palette` | `true` | Register `augment-command-palette` |
 | `extra_palette_entries` | `{}` | Your own palette entries, listed between the Sync and Pane groups |
 | `pane_count_mark` | `'grid'` | mark on tabs with 2+ panes: `'grid'` = a grid, replaced by the focus icon while zoomed; `'count'` (or `true`) = boxed pane count; `false` = focus icon only |

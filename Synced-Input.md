@@ -42,8 +42,16 @@ red, so it follows light/dark). Press the key again to include it.
 
 With the mouse: `Cmd+Shift+click` (`Ctrl+Shift+click` on Windows/Linux) on any pane of the
 synced tab excludes or includes that pane, without moving to it first. Shift makes the click
-reach WezTerm even over programs that use the mouse (vim, htop). Without sync the click does
-nothing.
+reach WezTerm even over programs that use the mouse (vim, htop).
+
+### Sync only the panes you pick
+
+With sync off, `Cmd+Shift+click` a pane (or press `Cmd+Shift+X` in it): sync starts on that
+pane alone, and the other panes start out excluded, with the tinted background. Each pane you
+click next joins. Keys typed in a chosen pane go to all chosen panes; keys typed in another
+pane go only there. If you exclude the last chosen pane, sync turns off. `Cmd+Shift+E` turns
+sync off as usual. Set `sync_select_start = false` to keep the key and click inactive without
+sync.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-exclude-dark.png"><img src="images/sync-exclude-light.png" alt="One excluded pane with a tinted background; the badge shows SYNC 2/3"></picture>
 
